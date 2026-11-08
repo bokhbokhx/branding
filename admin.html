@@ -6,10 +6,11 @@
 <title>لوحة المختص | براندي</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%2315263E'/%3E%3Ccircle cx='24' cy='24' r='19' fill='none' stroke='%23B8902F' stroke-width='2' opacity='.45'/%3E%3Ccircle cx='24' cy='24' r='12.5' fill='none' stroke='%23C9A94E' stroke-width='2.6'/%3E%3Ccircle cx='24' cy='24' r='4.8' fill='%23C9A94E'/%3E%3C/svg%3E">
 <style>
 :root{
-  --navy:#12303f; --navy2:#1c4152; --gold:#caa34b; --gold-soft:#f1d078;
-  --bg:#f4f6f7; --card:#ffffff; --line:#dbe4e7; --text:#17252d; --muted:#67757d;
+  --navy:#15263e; --navy2:#1c3654; --gold:#c9a94e; --gold-soft:#e8d29a;
+  --bg:#faf6ee; --card:#ffffff; --line:#eadfc4; --text:#1f2d3d; --muted:#6b6558;
   --danger:#b53c3c; --ok:#2e8b57;
 }
 *{box-sizing:border-box;}
@@ -24,7 +25,9 @@ button,input,textarea,select{font-family:inherit;}
   position:sticky; top:0; z-index:50; background:var(--navy); color:#fff;
   display:flex; align-items:center; justify-content:space-between; padding:10px 20px;
 }
-#topbar .logo{font-family:'Cairo',sans-serif; font-weight:800; color:var(--gold-soft); letter-spacing:2px; font-size:16px;}
+#topbar .logo{font-family:'Cairo',sans-serif; font-weight:800; color:var(--gold-soft); letter-spacing:2px; font-size:16px; display:flex; align-items:center; gap:8px;}
+.brandi-mark{width:20px; height:20px; flex-shrink:0;}
+.brandi-mark-lg{width:48px; height:48px;}
 #topbar button{background:rgba(255,255,255,.12); color:#fff; border:1px solid rgba(255,255,255,.25); border-radius:8px; padding:6px 10px; font-size:12.5px; cursor:pointer;}
 
 .wrap{max-width:1100px; margin:0 auto; padding:30px 24px 70px;}
@@ -44,7 +47,7 @@ textarea{min-height:70px; resize:vertical;}
 .hint{color:var(--muted); font-size:13.5px;}
 
 .login-box{max-width:380px; margin:90px auto;}
-.login-box .logo-big{font-family:'Cairo',sans-serif; font-weight:800; color:var(--navy); text-align:center; letter-spacing:4px; font-size:30px;}
+.login-box .logo-big{font-family:'Cairo',sans-serif; font-weight:800; color:var(--navy); text-align:center; letter-spacing:4px; font-size:30px; display:flex; flex-direction:column; align-items:center; gap:10px;}
 
 .list-row{display:flex; align-items:center; justify-content:space-between; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; cursor:pointer; background:#fff;}
 .list-row:hover{border-color:var(--gold);}
@@ -80,7 +83,7 @@ textarea{min-height:70px; resize:vertical;}
 <body>
 
 <div id="topbar">
-  <div class="logo">BRANDI — لوحة المختص</div>
+  <div class="logo"><svg class="brandi-mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="none" stroke="currentColor" stroke-width="2" opacity=".45"/><circle cx="24" cy="24" r="12.5" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="24" cy="24" r="4.8" fill="currentColor"/></svg>BRANDI — لوحة المختص</div>
   <button id="btnLogout" type="button" class="hidden">خروج</button>
 </div>
 
@@ -88,7 +91,7 @@ textarea{min-height:70px; resize:vertical;}
   <section id="screen-login" class="screen active">
     <div class="wrap">
       <div class="login-box card">
-        <div class="logo-big">BRANDI</div>
+        <div class="logo-big"><svg class="brandi-mark-lg" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="none" stroke="currentColor" stroke-width="2" opacity=".4"/><circle cx="24" cy="24" r="12.5" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="24" cy="24" r="4.8" fill="currentColor"/></svg>BRANDI</div>
         <p class="hint" style="text-align:center; margin-bottom:18px;">دخول المختص</p>
         <div class="field">
           <label for="pwInput">كلمة المرور</label>
